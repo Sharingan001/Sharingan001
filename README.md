@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" alt="ISHAN — systems :: security :: ai" width="820" />
+  <img src="banner.svg" alt="ISHAN — systems :: security :: ai" width="620" />
 </div>
 
 ```console
