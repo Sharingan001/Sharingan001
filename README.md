@@ -70,13 +70,5 @@ visitor@sharingan001:~$ git log --stat --author=ishan
 </p>
 
 ```console
-visitor@sharingan001:~$ ./trophies.sh
-```
-
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=Sharingan001&theme=matrix&no-frame=true&no-bg=true&column=-1&margin-w=6&margin-h=6" alt="trophies" />
-</p>
-
-```console
 visitor@sharingan001:~$ _
 ```
