@@ -1,11 +1,6 @@
-```
-    _________ __  _____    _   __
-   /  _/ ___// / / /   |  / | / /
-   / / \__ \/ /_/ / /| | /  |/ /
- _/ / ___/ / __  / ___ |/ /|  /
-/___//____/_/ /_/_/  |_/_/ |_/
-                [ systems :: security :: ai ]
-```
+<div align="center">
+  <img src="banner.svg" alt="ISHAN — systems :: security :: ai" width="820" />
+</div>
 
 ```console
 visitor@sharingan001:~$ whoami
